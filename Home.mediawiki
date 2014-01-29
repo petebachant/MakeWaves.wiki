@@ -1,7 +1,7 @@
 Welcome to the MakeWaves wiki!
 
 ===Technical info===
-* [[Wave spectra]]
+* [[Random wave spectra]]
 * [[Time series generation]]
 
 ===To-do list===
