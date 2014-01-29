@@ -15,7 +15,7 @@ An alternative representation is
 S(f) = \frac{5 H_{1/3}^2}{16 f_0} \frac{1}{\left(\frac{f}{f_0}\right)^5} e^{\frac{-5}{4} \left(\frac{f}{f_0}\right)^{-4}},
 </math>
 
-where <math>f_0</math> is peak frequency, <math>f</math> is frequency, and <math>H_{1/3}</math> is the significant wave height <ref>Washburn (1992) referencing Sarpkaya (1981)</ref>.
+where <math>f_0</math> is peak frequency, <math>f</math> is frequency, and <math>H_{1/3}</math> is the significant wave height <ref>Sarpkaya (1981)</ref>.
 
 ==JONSWAP==
 The Joint North Sea Wave Project (JONSWAP) spectrum is defined as <ref>http://www.wikiwaves.org/Ocean-Wave_Spectra#JONSWAP_Spectrum</ref>
@@ -46,7 +46,7 @@ where
 
 <math>\sigma_a</math> and <math>\sigma_b</math> indicate the width to the left and right side of the spectral peak, with typical values 0.07 and 0.09, respectively. For <math>f \leq f_p</math>, <math>\sigma=\sigma_a</math> and for <math>f \gt f_p</math>, <math>\sigma = \sigma_b</math>.
 
-<math>\gamma</math> is the peak enhancement factor, defined as the ratio of maximum spectral density to the maximum of a corresponding Pierson-Moskowitz spectrum. Values can range from 1--7 with a typical value of 3.3 <ref>Washburn (1992), Goda (1985)</ref>.
+<math>\gamma</math> is the peak enhancement factor, defined as the ratio of maximum spectral density to the maximum of a corresponding Pierson-Moskowitz spectrum. Values can range from 1--7 with a typical value of 3.3 <ref>Goda (1985)</ref>.
 
 ==Pierson-Moskowitz==
 The Pierson-Moskowitz spectrum is defined as
@@ -54,7 +54,7 @@ The Pierson-Moskowitz spectrum is defined as
 S(f) = \frac{\alpha g^2}{(2 \pi)^4 f^5} e^{-B/f^4},
 </math>
 
-where the Phillips Constant <math>\alpha = 8.1 \times 10^{-3}</math>, <math>g</math> is the gravitational constant, <math>B=0.74 \left(\frac{g}{2 \pi U}\right)^4</math>, and <math>U</math> is wind speed <ref>Washburn (1996) referencing Sarpkaya (1981)</ref>.
+where the Phillips Constant <math>\alpha = 8.1 \times 10^{-3}</math>, <math>g</math> is the gravitational constant, <math>B=0.74 \left(\frac{g}{2 \pi U}\right)^4</math>, and <math>U</math> is wind speed <ref>Sarpkaya (1981)</ref>.
 
 == References ==
-{{Reflist}}
+<references />
