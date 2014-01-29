@@ -1,0 +1,19 @@
+The relationship between wave height, <math>H</math>, and stroke length at the waterline, <math>S(z=0)</math>, for a hinged wavemaker is <ref>Dean & Dalrymple, 1984. "Water Wave Mechanics for Engineers and Scientists." Chapter 6.</ref> <ref>Ursell, 1959.</ref> <ref>http://journals.cambridge.org/download.php?file=%2FFLM%2FFLM7_01%2FS0022112060000037a.pdf&code=95ebcbb17d7b3076d4063bbf512011e1 Forced small-amplitude water waves: a comparison of theory and experiment</ref>
+
+<math>
+\frac{H}{S(z=0)} = 4 \left( \frac{\sinh(kh)}{kh} \right) \frac{kh \,\sinh(kh)-\cosh(kh) +1}{\sinh(2kh) + 2kh} ,
+</math>
+
+where <math>k</math> is the wave number, <math>(k=2\pi/L)</math>, where <math>L</math> is wavelength) and <math>h</math> is the mean water depth.
+
+Currently this is done for regular waves with the following code:
+<source lang="Python">
+def elev2stroke(ts_elev, waveheight, waveperiod):
+    """Computes piston stroke from elevation time series.
+    Still needs to be checked for random waves parameters."""
+    k = dispsolver(2*pi/waveperiod, water_depth, 2)
+    kh = k*water_depth
+    factor = paddle_height/water_depth
+    stroke = 4*(sinh(kh)/kh)*(kh*sinh(kh)-cosh(kh)+1)/(sinh(2*kh)+2*kh)
+    return ts_elev*factor/stroke
+</source>
