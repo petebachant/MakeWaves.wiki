@@ -15,7 +15,7 @@ An alternative representation is
 S(f) = \frac{5 H_{1/3}^2}{16 f_0} \frac{1}{\left(\frac{f}{f_0}\right)^5} e^{\frac{-5}{4} \left(\frac{f}{f_0}\right)^{-4}},
 </math>
 
-where <math>f_0</math> is peak frequency, <math>f</math> is frequency, and $H_{1/3}$ is the significant wave height <ref>Washburn (1992) referencing Sarpkaya (1981)</ref>.
+where <math>f_0</math> is peak frequency, <math>f</math> is frequency, and <math>H_{1/3}</math> is the significant wave height <ref>Washburn (1992) referencing Sarpkaya (1981)</ref>.
 
 ==JONSWAP==
 The Joint North Sea Wave Project (JONSWAP) spectrum is defined as <ref>http://www.wikiwaves.org/Ocean-Wave_Spectra#JONSWAP_Spectrum</ref>
