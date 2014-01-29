@@ -1,9 +1,9 @@
 Welcome to the MakeWaves wiki!
 
-==Technical info==
+=== Technical info ===
 * [[Random wave spectra]]
 * [[Time series generation]]
 * [[Converting elevation to piston stroke]]
 
-==To-do list==
-* Experimental testing
+=== Development ===
+See the [https://github.com/petebachant/MakeWaves/blob/master/README.md README] for the to-do list.
