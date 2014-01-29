@@ -55,3 +55,6 @@ S(f) = \frac{\alpha g^2}{(2 \pi)^4 f^5} e^{-B/f^4},
 </math>
 
 where the Phillips Constant <math>\alpha = 8.1 \times 10^{-3}</math>, <math>g</math> is the gravitational constant, <math>B=0.74 \left(\frac{g}{2 \pi U}\right)^4</math>, and <math>U</math> is wind speed <ref>Washburn (1996) referencing Sarpkaya (1981)</ref>.
+
+== References ==
+{{Reflist}}
