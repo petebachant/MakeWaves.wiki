@@ -6,4 +6,5 @@ Welcome to the MakeWaves wiki!
 * [[Converting elevation to piston stroke]]
 
 === Development ===
+* [[Feature ideas]]
 See the [https://github.com/petebachant/MakeWaves/blob/master/README.md README] for the to-do list.
