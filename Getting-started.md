@@ -1,4 +1,4 @@
-These are some instructions for the absolute beginner to start working on MakeWaves on Windows, including setting up a Python, git, and other various dependencies.
+These are some instructions for the absolute beginner to start working on MakeWaves on Windows, including setting up a Python environment, git, and other various dependencies.
 
 1. Download and install a Python 2.7 package that includes Numpy, Scipy, matplotlib, and PyQt4. 
    [Python(x,y)](https://code.google.com/p/pythonxy/wiki/Downloads?tm=2) is a good option.
