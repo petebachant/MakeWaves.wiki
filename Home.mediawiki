@@ -14,7 +14,7 @@ Welcome to the MakeWaves wiki! MakeWaves is a desktop application for generating
 * [[Time series generation]]
 * [[Converting elevation to piston stroke]]
 
-=== Development ===
+=== Contributing ===
 * [[Getting started]]
 * [[Feature ideas]]
 See the [https://github.com/petebachant/MakeWaves/blob/master/README.md README] for the to-do list.
