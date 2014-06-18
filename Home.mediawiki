@@ -16,5 +16,4 @@ Welcome to the MakeWaves wiki! MakeWaves is a desktop application for generating
 
 === Contributing ===
 * [[Getting started]]
-* [[Feature ideas]]
-See the [https://github.com/petebachant/MakeWaves/blob/master/README.md#to-do README's to-do list].
+* [https://github.com/petebachant/MakeWaves/blob/master/README.md#to-do To-do list--bugs and feature requests].
