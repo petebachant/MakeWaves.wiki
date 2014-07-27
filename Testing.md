@@ -1,0 +1,1 @@
+To test the software output, we can use a simulated NI-DAQ device.
