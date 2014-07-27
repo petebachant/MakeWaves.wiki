@@ -1,1 +1,3 @@
-To test the software output, we can use a simulated NI-DAQ device.
+## Setting up a simulated DAQ device
+
+To test the software output, we can use a simulated NI-DAQ device. To do this, we use National Instruments' Measurement and Automation Explorer (NI MAX), which is installed with the DAQmx drivers, available from their website. After installation, open up NI MAX, right click on "Devices and Interfaces", and select "Create New...". Create a new USB-6003 and make sure it's named "Dev1" (it will be by default if there are no other devices installed). 
