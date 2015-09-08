@@ -17,3 +17,6 @@ def elev2stroke(ts_elev, waveheight, waveperiod):
     stroke = 4*(sinh(kh)/kh)*(kh*sinh(kh)-cosh(kh)+1)/(sinh(2*kh)+2*kh)
     return ts_elev*factor/stroke
 </source>
+
+== References ==
+<references />
