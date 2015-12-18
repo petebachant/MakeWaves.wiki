@@ -10,9 +10,7 @@ where ![\omega](http://mathurl.com/3f7l42h.png) is the radian frequency, ![\omeg
 
 An alternative representation is
 
-<math>
-S(f) = \frac{5 H_{1/3}^2}{16 f_0} \frac{1}{\left(\frac{f}{f_0}\right)^5} e^{\frac{-5}{4} \left(\frac{f}{f_0}\right)^{-4}},
-</math>
+![S(f) = \frac{5 H_{1/3}^2}{16 f_0} \frac{1}{\left(\frac{f}{f_0}\right)^5} e^{\frac{-5}{4} \left(\frac{f}{f_0}\right)^{-4}},](http://mathurl.com/gufy6zf.png)
 
 where <math>f_0</math> is peak frequency, <math>f</math> is frequency, and <math>H_{1/3}</math> is the significant wave height <ref>Sarpkaya (1981)</ref>.
 
