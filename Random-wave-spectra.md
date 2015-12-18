@@ -24,9 +24,7 @@ The Joint North Sea Wave Project (JONSWAP) spectrum is defined as [[3](http://ww
 
 where
 
-<math>
-r=\exp\left[-\frac{(\omega-\omega_p)^2}{2\sigma^2\omega_p^2}\right],
-</math>
+![r=\exp\left[-\frac{(\omega-\omega_p)^2}{2\sigma^2\omega_p^2}\right],](http://mathurl.com/nkvzauy.png)
 
 or
 
