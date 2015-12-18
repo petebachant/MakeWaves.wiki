@@ -17,11 +17,10 @@ where ![f_0](http://mathurl.com/hqlh9hq.png) is peak frequency, ![f](http://math
 
 ## JONSWAP
 
-The Joint North Sea Wave Project (JONSWAP) spectrum is defined as <ref>http://www.wikiwaves.org/Ocean-Wave_Spectra#JONSWAP_Spectrum</ref>
+The Joint North Sea Wave Project (JONSWAP) spectrum is defined as [[3](http://www.wikiwaves.org/Ocean-Wave_Spectra#JONSWAP_Spectrum)]
 
-<math>
-S_j(\omega)=\frac{\alpha g^2}{\omega^5}\exp\left[-\frac{5}{4}\left(\frac{\omega_p}{\omega}\right)^4\right]\gamma^r,
-</math>
+
+![S_j(\omega)=\frac{\alpha g^2}{\omega^5}\exp\left[-\frac{5}{4}\left(\frac{\omega_p}{\omega}\right)^4\right]\gamma^r,](http://mathurl.com/zdpaqfq.png)
 
 where
 
@@ -61,3 +60,4 @@ where the Phillips Constant <math>\alpha = 8.1 \times 10^{-3}</math>, <math>g</m
 
 1. http://ocw.mit.edu/courses/mechanical-engineering/2-017j-design-of-electromechanical-robotic-systems-fall-2009/assignments/MIT2_017JF09_p04.pdf
 2. Sarpkaya (1981)
+3. http://www.wikiwaves.org/Ocean-Wave_Spectra#JONSWAP_Spectrum
