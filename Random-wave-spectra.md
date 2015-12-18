@@ -2,7 +2,7 @@ This section describes the random wave spectra generation capabilities and assoc
 
 ## Bretschneider
 
-The Bretschneider spectrum is defined as [(1)](http://ocw.mit.edu/courses/mechanical-engineering/2-017j-design-of-electromechanical-robotic-systems-fall-2009/assignments/MIT2_017JF09_p04.pdf)
+The Bretschneider spectrum is defined as [[1](http://ocw.mit.edu/courses/mechanical-engineering/2-017j-design-of-electromechanical-robotic-systems-fall-2009/assignments/MIT2_017JF09_p04.pdf)]
 
 ![](http://mathurl.com/render.cgi?S%28%5Comega%29%20%3D%20%5Cfrac%7B5%7D%7B16%7D%20%5Cfrac%7B%5Comega_m%5E4%7D%7B%5Comega%5E5%7DH_%7B1/3%7D%5E2%20e%5E%7B-5%5Comega_m%5E4/4%5Comega%5E4%7D%2C%5Cnocache)
 
@@ -47,7 +47,9 @@ where
 
 <math>\gamma</math> is the peak enhancement factor, defined as the ratio of maximum spectral density to the maximum of a corresponding Pierson-Moskowitz spectrum. Values can range from 1--7 with a typical value of 3.3 <ref>Goda (1985)</ref>.
 
-==Pierson-Moskowitz==
+
+## Pierson-Moskowitz
+
 The Pierson-Moskowitz spectrum is defined as
 <math>
 S(f) = \frac{\alpha g^2}{(2 \pi)^4 f^5} e^{-B/f^4},
@@ -55,5 +57,7 @@ S(f) = \frac{\alpha g^2}{(2 \pi)^4 f^5} e^{-B/f^4},
 
 where the Phillips Constant <math>\alpha = 8.1 \times 10^{-3}</math>, <math>g</math> is the gravitational constant, <math>B=0.74 \left(\frac{g}{2 \pi U}\right)^4</math>, and <math>U</math> is wind speed <ref>Sarpkaya (1981)</ref>.
 
-== References ==
-<references />
+## References
+
+1. http://ocw.mit.edu/courses/mechanical-engineering/2-017j-design-of-electromechanical-robotic-systems-fall-2009/assignments/MIT2_017JF09_p04.pdf
+
