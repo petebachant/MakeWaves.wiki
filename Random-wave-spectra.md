@@ -12,9 +12,11 @@ An alternative representation is
 
 ![S(f) = \frac{5 H_{1/3}^2}{16 f_0} \frac{1}{\left(\frac{f}{f_0}\right)^5} e^{\frac{-5}{4} \left(\frac{f}{f_0}\right)^{-4}},](http://mathurl.com/gufy6zf.png)
 
-where <math>f_0</math> is peak frequency, <math>f</math> is frequency, and <math>H_{1/3}</math> is the significant wave height <ref>Sarpkaya (1981)</ref>.
+where ![f_0](http://mathurl.com/hqlh9hq.png) is peak frequency, ![f](http://mathurl.com/3h8nd9p.png) is frequency, and ![H_{1/3}](http://mathurl.com/jfnu6jl.png) is the significant wave height [2].
 
-==JONSWAP==
+
+## JONSWAP
+
 The Joint North Sea Wave Project (JONSWAP) spectrum is defined as <ref>http://www.wikiwaves.org/Ocean-Wave_Spectra#JONSWAP_Spectrum</ref>
 
 <math>
@@ -58,4 +60,4 @@ where the Phillips Constant <math>\alpha = 8.1 \times 10^{-3}</math>, <math>g</m
 ## References
 
 1. http://ocw.mit.edu/courses/mechanical-engineering/2-017j-design-of-electromechanical-robotic-systems-fall-2009/assignments/MIT2_017JF09_p04.pdf
-
+2. Sarpkaya (1981)
