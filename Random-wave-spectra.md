@@ -4,10 +4,9 @@ This section describes the random wave spectra generation capabilities and assoc
 
 The Bretschneider spectrum is defined as [(1)](http://ocw.mit.edu/courses/mechanical-engineering/2-017j-design-of-electromechanical-robotic-systems-fall-2009/assignments/MIT2_017JF09_p04.pdf)
 
-
 ![](http://mathurl.com/render.cgi?S%28%5Comega%29%20%3D%20%5Cfrac%7B5%7D%7B16%7D%20%5Cfrac%7B%5Comega_m%5E4%7D%7B%5Comega%5E5%7DH_%7B1/3%7D%5E2%20e%5E%7B-5%5Comega_m%5E4/4%5Comega%5E4%7D%2C%5Cnocache)
 
-where ![](http://mathurl.com/render.cgi?%5Cinlinemode%20%5Comega%5Cnocache) is the radian frequency, ![](http://mathurl.com/jt64gcf.png) is the modal (most likely) frequency <math>(\omega_m=2\pi/T_{\mathrm{peak}})</math>, and <math>H_{1/3}</math> is the [http://en.wikipedia.org/wiki/Significant_wave_height Significant Wave Height].
+where ![](http://mathurl.com/3f7l42h.png) is the radian frequency, ![](http://mathurl.com/jt64gcf.png) is the modal (most likely) frequency ![](http://mathurl.com/z2adsm8.png), and ![](http://mathurl.com/jfnu6jl.png) is the [significant wave height]([http://en.wikipedia.org/wiki/Significant_wave_height).
 
 An alternative representation is
 
