@@ -28,17 +28,13 @@ where
 
 or
 
-<math>
-S(f) = \alpha (H_{1/3})^2 (T_p)^{-4} f^{-5} e^{-1.25 (T_p f)^{-4}} \gamma^{e^{\frac{(-T_p f -1)^2}{2 \sigma^2}}},
-</math>
+![S(f) = \alpha (H_{1/3})^2 (T_p)^{-4} f^{-5} e^{-1.25 (T_p f)^{-4}} \gamma^{e^{\frac{(-T_p f -1)^2}{2 \sigma^2}}},](http://mathurl.com/hm7cld9.png)
 
 where
 
-<math>
-\alpha=\frac{0.0624}{0.230+0.0336 \gamma-0.185 (1.9+\gamma)^{-1}},
-</math>
+![\alpha=\frac{0.0624}{0.230+0.0336 \gamma-0.185 (1.9+\gamma)^{-1}},](http://mathurl.com/qhvzpks.png)
 
-<math>H_{1/3}</math> is the significant wave height, and <math>T_p</math> is the peak period.
+![H_{1/3}](http://mathurl.com/jfnu6jl.png) is the significant wave height, and <math>T_p</math> is the peak period.
 
 <math>\sigma_a</math> and <math>\sigma_b</math> indicate the width to the left and right side of the spectral peak, with typical values 0.07 and 0.09, respectively. For <math>f \leq f_p</math>, <math>\sigma=\sigma_a</math> and for <math>f \gt f_p</math>, <math>\sigma = \sigma_b</math>.
 
