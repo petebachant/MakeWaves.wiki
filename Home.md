@@ -1,15 +1,19 @@
 Welcome to the MakeWaves wiki! MakeWaves is a desktop application for generating waves with UNH's flap-style wavemaker. 
 
-=== Features ===
-* Generate regular waves
-** From height and period
-** From height and wavelength
-* Generate random waves
-** Bretschneider
-** JONSWAP
-** Pierson-Moskowitz
 
-=== Technical info ===
+## Features
+
+* Generate regular waves
+  * From height and period
+  * From height and wavelength
+* Generate random waves
+  * Bretschneider
+  * JONSWAP
+  * Pierson-Moskowitz
+
+
+## Technical info
+
 * [[Random wave spectra]]
 * [[Time series generation]]
 * [[Converting elevation to piston stroke]]
