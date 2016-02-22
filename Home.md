@@ -1,4 +1,4 @@
-<img align="right" src="http://i.imgur.com/9If9o2u.png", width="50%">
+<img align="right" src="http://i.imgur.com/9If9o2u.png", width="60%">
 
 Welcome to the MakeWaves wiki! MakeWaves is a desktop application for generating waves with UNH's flap-style wavemaker. 
 
@@ -20,8 +20,9 @@ Welcome to the MakeWaves wiki! MakeWaves is a desktop application for generating
 * [[Time series generation]]
 * [[Converting elevation to piston stroke]]
 
+
 ## Development
 
 * [[Getting started]]
-* [https://github.com/petebachant/MakeWaves/issues](To-do list--bugs and feature requests).
+* [Issue tracker--bugs and feature requests](https://github.com/petebachant/MakeWaves/issues).
 * [[Testing]]
