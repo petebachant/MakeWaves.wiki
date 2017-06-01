@@ -1,4 +1,4 @@
-<img align="right" src="http://i.imgur.com/9If9o2u.png", width="60%">
+<img align="right" src="http://i.imgur.com/9If9o2u.png" width="60%">
 
 Welcome to the MakeWaves wiki! MakeWaves is a desktop application for generating waves with UNH's flap-style wavemaker. 
 
